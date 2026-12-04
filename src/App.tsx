@@ -1,8 +1,13 @@
+import AppShell from "./components/AppShell";
+
 function App() {
 
   return (
     <>
-      <h1>Taskly-Manger</h1>
+      <AppShell >
+
+        
+      </AppShell>
     </>
   )
 }
