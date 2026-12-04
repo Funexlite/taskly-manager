@@ -95,5 +95,5 @@ src/
 
 ## Author
  
-[Your Name] · [GitHub](https://github.com/funexlite) · [Portfolio](https://funexlite.github.io)
+[Excellent-Okoyanor] · [GitHub](https://github.com/funexlite) · [Portfolio](https://funexlite.github.io)
  
