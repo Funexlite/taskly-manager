@@ -9,7 +9,7 @@ export interface Task {
     description: string,
     dueDate: string,
     priority: Priority,
-    done: Boolean
+    done: boolean
 }
 
 export type TaskDraft = Omit<Task, "id" | "done">;
